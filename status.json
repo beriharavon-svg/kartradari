@@ -1,0 +1,23 @@
+{
+ "run_at": "2027-01-02T10:15:16+00:00",
+ "errors": [],
+ "selected": 2500,
+ "db_size": {
+  "tables": {
+   "cards": 5.3,
+   "events": 0.1,
+   "catalog": 205.4,
+   "holdings": 0.1,
+   "showcases": 0.1,
+   "ebay_cache": 0.3,
+   "card_prices": 72.6,
+   "folder_items": 0.1
+  },
+  "total_mb": 298.1
+ },
+ "priced": 2481,
+ "skipped": 19,
+ "no_data": 0,
+ "credits": 4962,
+ "minutes": 83.1
+}
